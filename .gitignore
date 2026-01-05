@@ -1,0 +1,81 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Dotnet artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.psmdcp
+
+# Entity Framework
+*.dbmdl
+*.jfm
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Publish output
+wwwroot/dist/
+wwwroot/node_modules/
+publish/
+*.publish.xml
+
+# Blazor specific
+wwwroot/css/app.css.map
+wwwroot/css/*.map
+
+# User secrets
+secrets.json
+
+# Local database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Test results
+TestResults/
+*.trx
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Backup & temp files
+*~
+*.tmp
+*.bak
+*.swp
+
+# Global JetBrains Rider settings
+.idea/
+
+# .NET Core
+*.vs/
